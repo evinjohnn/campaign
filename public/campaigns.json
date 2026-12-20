@@ -1,19 +1,19 @@
 {
   "active_campaigns": [
     {
-      "id": "spring-sale-2026",
-      "type": "promo",
-      "priority": 1,
-      "title": "Natively Pro",
-      "message": "Last Chance. Early adopter pricing ends in 24 hours. Use code SAVE30 and get it for $15",
-      "cta_text": "Unlock for $15",
-      "url": "https://checkout.dodopayments.com/buy/pdt_0NbHo6EnXlNPqNcZ14OTi?quantity=1",
-      "icon": "sparkles",
+      "id": "unsupported-old-version-heynatively-2026-12",
+      "type": "update",
+      "priority": 100,
+      "title": "Update Required",
+      "message": "This version of Natively is no longer supported. Please download the latest version directly from heynatively.com for the latest fixes and features.",
+      "cta_text": "Download from heynatively.com",
+      "url": "https://heynatively.com",
+      "icon": "alert",
       "targeting": {
         "os": "all",
-        "requires_premium": false
+        "max_version": "2.8.8"
       },
-      "expires_at": "2026-12-31T23:59:59Z"
+      "expires_at": "2027-12-31T23:59:59Z"
     }
   ]
 }
